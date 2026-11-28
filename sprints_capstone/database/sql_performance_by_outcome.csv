@@ -1,0 +1,13 @@
+learner_status,assessment_name,learners_with_score,average_score
+Active,project,15,83.67
+Active,week_1_quiz,16,83.19
+Active,week_2_quiz,15,83.07
+Active,week_3_quiz,15,84.67
+Active,week_4_quiz,15,83.8
+Active,week_5_quiz,16,84.69
+Dropped out,project,3,23.33
+Dropped out,week_1_quiz,8,44.38
+Dropped out,week_2_quiz,7,45.29
+Dropped out,week_3_quiz,6,39.17
+Dropped out,week_4_quiz,4,35.0
+Dropped out,week_5_quiz,3,25.0

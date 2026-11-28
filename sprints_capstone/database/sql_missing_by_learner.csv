@@ -1,0 +1,16 @@
+learner_id,cohort_city,missing_assessments,total_assessment_slots,dropped_out
+LRN-1016,Minya,5,6,1
+LRN-1003,Giza,4,6,1
+LRN-1008,Ismailia,3,6,1
+LRN-1023,Cairo,3,6,1
+LRN-1010,Alexandria,2,6,1
+LRN-1004,Mansoura,1,6,0
+LRN-1006,Cairo,1,6,0
+LRN-1007,Tanta,1,6,0
+LRN-1011,Port Said,1,6,0
+LRN-1014,Giza,1,6,0
+LRN-1015,Suez,1,6,0
+LRN-1020,Cairo,1,6,0
+LRN-1021,Giza,1,6,0
+LRN-1022,Mansoura,1,6,0
+LRN-1025,Assiut,1,6,0

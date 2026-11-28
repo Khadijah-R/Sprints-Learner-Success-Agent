@@ -1,0 +1,31 @@
+// Entity-Relationship Diagram for the Sprints Learner Success database
+// Mermaid ER diagram syntax. Open in a Mermaid-compatible editor/viewer.
+
+erDiagram
+    LEARNERS {
+        TEXT learner_id PK
+        TEXT cohort_city
+    }
+
+    ASSESSMENTS {
+        INTEGER assessment_id PK
+        TEXT learner_id FK
+        TEXT assessment_name
+        INTEGER week_number
+        REAL score
+    }
+
+    FEEDBACK {
+        INTEGER feedback_id PK
+        TEXT learner_id FK, UK
+        TEXT feedback_text
+    }
+
+    DROPOUT_OUTCOMES {
+        TEXT learner_id PK, FK
+        INTEGER dropped_out
+    }
+
+    LEARNERS ||--o{ ASSESSMENTS : has
+    LEARNERS ||--o| FEEDBACK : provides
+    LEARNERS ||--o| DROPOUT_OUTCOMES : receives

@@ -1,0 +1,11 @@
+week_number,learner_status,learners_with_score,average_score
+1,Active,16,83.1875
+1,Dropped out,8,44.375
+2,Active,15,83.06666666666666
+2,Dropped out,7,45.285714285714285
+3,Active,15,84.66666666666667
+3,Dropped out,6,39.166666666666664
+4,Active,15,83.8
+4,Dropped out,4,35.0
+5,Active,16,84.6875
+5,Dropped out,3,25.0
