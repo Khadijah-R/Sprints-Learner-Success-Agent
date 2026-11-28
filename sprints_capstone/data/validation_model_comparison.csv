@@ -1,0 +1,4 @@
+model,validation_accuracy,validation_precision,validation_recall,validation_f1
+Majority-class baseline,0.6,0.0,0.0,0.0
+Logistic regression,0.6,0.0,0.0,0.0
+PyTorch feed-forward neural network,1.0,1.0,1.0,1.0
