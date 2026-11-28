@@ -1,0 +1,6 @@
+learner_id,actual_dropout,predicted_probability,predicted_dropout
+LRN-1011,0,0.207,0
+LRN-1017,0,0.163,0
+LRN-1025,0,0.275,1
+LRN-1007,0,0.168,0
+LRN-1012,1,0.52,1
