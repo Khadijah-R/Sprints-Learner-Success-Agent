@@ -5,6 +5,25 @@ from textblob import TextBlob
 import spacy, re
 
 nlp = spacy.load("en_core_web_sm")
+
+# Custom learning-topic entity patterns
+ruler = nlp.add_pipe("entity_ruler", before="ner")
+
+patterns = [
+    {"label": "LEARNING_TOPIC", "pattern": "machine learning"},
+    {"label": "LEARNING_TOPIC", "pattern": "deep learning"},
+    {"label": "LEARNING_TOPIC", "pattern": "Python"},
+    {"label": "LEARNING_TOPIC", "pattern": "SQL"},
+    {"label": "LEARNING_TOPIC", "pattern": "assignment"},
+    {"label": "LEARNING_TOPIC", "pattern": "data analysis"},
+    {"label": "LEARNING_TOPIC", "pattern": "neural network"},
+]
+
+ruler.add_patterns(patterns)
+
+
+# Custom learning-topic entity patterns
+
 app = FastAPI(title="Sprints Learner Support NLP API")
 
 class AnalyzeRequest(BaseModel):
